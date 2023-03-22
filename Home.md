@@ -9,6 +9,7 @@ Welcome to the Python-Tic-Tac-Toe wiki!
 * Making the Check for win feature better
 * Rematch feature
 * Cleaner code in general
+* Win counter for each player
 
 ***
 ## Recent Updates
