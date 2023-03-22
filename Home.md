@@ -14,5 +14,5 @@ Welcome to the Python-Tic-Tac-Toe wiki!
 ## Recent Updates
 
 ***
-** Non-int inputs not crashing the game
+* Non-int inputs not crashing the game
 * The game automatically ending when no player has won after all fields have been filled
